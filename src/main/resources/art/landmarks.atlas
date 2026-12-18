@@ -1,0 +1,9 @@
+academic_quadrangle 0 0 288 128
+bookstore 386 129 128 64
+computing_lab 289 0 192 128
+computing_science 0 129 224 128
+courtyard_pool 0 258 128 64
+graduation_hall 225 129 160 128
+hall_door_locked 129 258 32 32
+hall_door_open 162 258 32 32
+lab_entrance_glass 364 72 36 30
