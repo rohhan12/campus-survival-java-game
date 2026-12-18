@@ -1,0 +1,57 @@
+GIMP Palette
+Name: Campus Survival
+Columns: 8
+#
+136  97  63	bark
+190 144  88	barkLight
+ 41 101 141	blue
+250 241 216	cream
+ 82 116 135	glass
+ 53  79  96	glassDark
+121 154 168	glassLight
+242 195  79	gold
+226 199 147	gravel
+236 216 170	gravelLight
+199 172 119	gravelShade
+ 38  47  72	indigo
+ 37  57  68	ink
+101 181  77	lawn
+149 203 104	lawnFleck
+128 196  96	lawnLight
+ 85 161  67	lawnShadow
+ 54 138  77	leaf
+ 34  99  66	leafDark
+101 181  83	leafLight
+139 202  98	leafSun
+194 106  38	orange
+ 44 136  98	pine
+ 27  94  74	pineDark
+ 80 167 121	pineLight
+208 206 193	plaza
+183 180 167	plazaJoint
+224 223 210	plazaLight
+116  81 163	purple
+165 163 150	recess
+168  30  55	red
+228  85  85	redLight
+166 188 194	reflection
+145 199 213	ripple
+181 181 168	roof
+200 199 184	roofLight
+152 155 144	roofShade
+ 49  76  70	shadow
+120  89  60	soil
+222 212 190	stone
+240 228 200	stoneLight
+184 171 147	stoneShadow
+ 25 117  83	teal
+112 188 133	tealLight
+236 210 159	walk
+228 199 146	walkGrain
+208 181 135	walkJoint
+244 223 181	walkLight
+ 78 155 189	water
+ 57 129 162	waterDark
+255 249 236	white
+172 121  72	wood
+213 163 102	woodLight
