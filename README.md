@@ -55,25 +55,6 @@ Collect at least 120 credits and pass CMPT 120, CMPT 125 and CMPT 225 in prerequ
 | V | Switch camera view |
 | Escape | Cancel a course question |
 
-## Project structure
-
-```text
-campus-survival/
-├── assets/                   # Editable Aseprite artwork and palette
-├── screenshots/              # Menu and gameplay previews
-├── src/
-│   ├── main/
-│   │   ├── java/campussurvival/
-│   │   │   ├── audio/         # Sound effects
-│   │   │   ├── controller/    # Game flow and input
-│   │   │   ├── model/         # Gameplay, maps and rules
-│   │   │   └── ui/            # Swing interface and rendering
-│   │   └── resources/         # Packaged artwork and audio
-│   └── test/java/             # JUnit tests
-├── pom.xml                    # Maven build configuration
-└── README.md
-```
-
 ## Testing
 
 ```sh
@@ -82,7 +63,3 @@ mvn clean verify
 ```
 
 The second command builds the application and generates a JaCoCo coverage report at `target/site/jacoco/index.html`. Swing controller tests require a desktop environment and may be skipped on headless systems.
-
-## Credits
-
-Originally developed as a team project by Group 13 for CMPT 276 at Simon Fraser University in Fall 2026.
